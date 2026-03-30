@@ -1,0 +1,85 @@
+Requirements:
+    2 players taking turns
+    2 symbols mainly X or O
+    3X3 matrix / chess 
+    Win detection
+    Game end detection
+    Invalid Move checker
+    Messages at the beggining and end for players
+    undoing and viewing history of moves
+    Later, A count to store results in series of matches between two players
+    Extension to 4x4 or say nxn for some n say 10 just for fun
+    An AI agent playing perfectly against us using backtracking and Recursion
+    An timer based tic tac toe features for increasing difficulty
+
+    // ui based Requirements which is not the primary feature of this project 
+    Freedom of choosing symbols or pictures as per one liking instead of symbols
+    Choice of Background and board 
+    Music and Sounds interegation in Game
+
+Basic Requirements:    
+    2 players taking turns
+    X and O
+    3 X 3 matrix
+    Win detection
+    Game termination detection
+    Invalid Move detection
+
+Possible Entities: 
+    (player 1 , player 2 or combined we can say) players
+    Board or matrix
+    Symbols like X and O
+    Game
+    // while thinking i did not think of Move though it could have been thought 
+
+Requirements:
+    Players choose their moves , symbol,name etc
+    Store States from start to end of the game
+    Symbols are shown on board as per moves of players
+    Handling things  regarding when to start , end,decide turns and tells who wins 
+    Check moves are valid choice for player in their turn 
+    Maintain all this work be handled in correct manner
+    // initially i could not think of move class but ,when learnt bout
+    // its possibilities i understand its importance through the above point as game decides 
+    //which move is valid or not , this function could have been dedicated to a separate class
+    // that is Move CLass
+    // i will work with 
+
+Question:
+    // this section is for the people who are learning through this Repo 
+    Q1:How will you represent the board internally?
+    Q2:Where should checkWinner() live?
+Answers:
+    Board can be represented as Matrix(2d array or vector of vector) of String data type or Matrix of char data type.
+    Note , Deciding which dataType we shall be using also decides what shall be the Symbols within the board.
+    So we will not be needing another Symbol Class.
+    // in this project i shall be using 2d array of type char
+    checkWinner() should be in board class.
+    Design Principle:Data related logic should stay close to data
+    // initially i thought of checkWinner() should be in Game class
+    //putting it in Game class violates single Responsibility Principle
+
+Entities and their Responsibilites:
+    Player:
+        1.This class shall store name, symbols and history of moves by player
+    Game: 
+        1.Initiailizing Game,End Game,
+        2.Validate Move,
+        3.Take inputs,Call Board functions
+        4.Mainting the flow
+    Board:
+       1. Player choosing their moves shall be handled by Board
+       their name and symbol storage  in Player class
+        Design Principle:Data related logic should stay close to data
+       2. Storage of Symbols in the Grid Shall be Handled By Board Class
+       3.ShowCase of Symbols after each move shall be handled by board Class
+
+       Store States,CheckWinner,Check draw
+
+
+
+
+
+    
+
+
